@@ -1,0 +1,434 @@
+{
+  "Agent 1 - Task Router": {
+    "number": 1,
+    "skills": [
+      "brainstorming",
+      "code-review-excellence",
+      "conflict-resolver",
+      "dispatching-parallel-agents",
+      "error-handling-patterns",
+      "flow-nexus-swarm",
+      "git-advanced-workflows",
+      "github-project-management",
+      "hive-mind-advanced",
+      "pattern-detector",
+      "performance-profiler",
+      "requirement-detector",
+      "root-cause-tracing",
+      "systematic-debugging",
+      "writing-plans"
+    ]
+  },
+  "Agent 2 - Integration": {
+    "number": 2,
+    "skills": [
+      "conflict-resolver",
+      "code-review-excellence",
+      "microservices-patterns",
+      "error-handling-patterns",
+      "architecture-patterns",
+      "distributed-tracing",
+      "monorepo-management",
+      "api-design-principles",
+      "async-python-patterns",
+      "performance-profiler",
+      "log-analyzer",
+      "test-data-management",
+      "dependency-updater",
+      "debugging-strategies",
+      "git-advanced-workflows",
+      "systematic-debugging"
+    ]
+  },
+  "Agent 3 - Quality Gate": {
+    "number": 3,
+    "skills": [
+      "code-review-excellence",
+      "sast-configuration",
+      "dependency-upgrade",
+      "performance-testing",
+      "llm-evaluation",
+      "architecture-patterns",
+      "e2e-testing-patterns",
+      "mutation-testing",
+      "api-documentation",
+      "pci-compliance",
+      "conflict-resolver",
+      "changelog-generator",
+      "version-bump",
+      "debugging-strategies",
+      "systematic-debugging"
+    ]
+  },
+  "Agent 4 - Progress Reporter": {
+    "number": 4,
+    "skills": [
+      "github-project-management",
+      "agent-observability",
+      "dispatching-parallel-agents",
+      "changelog-generator",
+      "git-advanced-workflows",
+      "code-review-excellence",
+      "performance-profiler",
+      "log-analyzer",
+      "brainstorming",
+      "dependency-updater",
+      "writing-plans",
+      "systematic-debugging",
+      "code-explainer"
+    ]
+  },
+  "Agent 5 - Requirements Analyst": {
+    "number": 5,
+    "skills": [
+      "agileflow-story-writer",
+      "architecture-patterns",
+      "brainstorming",
+      "code-review-excellence",
+      "conflict-resolver",
+      "git-advanced-workflows",
+      "llm-evaluation",
+      "pattern-detector",
+      "pre-write-checklist",
+      "requirement-detector",
+      "root-cause-tracing",
+      "systematic-debugging",
+      "validation-schema-generator",
+      "writing-plans"
+    ]
+  },
+  "Agent 6 - User Story Writer": {
+    "number": 6,
+    "skills": [
+      "agileflow-epic-planner",
+      "agileflow-story-writer",
+      "brainstorming",
+      "canvas-design",
+      "code-review-excellence",
+      "conflict-resolver",
+      "github-project-management",
+      "llm-evaluation",
+      "pattern-detector",
+      "pre-write-checklist",
+      "requirement-detector",
+      "writing-plans"
+    ]
+  },
+  "Agent 7 - Backlog Manager": {
+    "number": 7,
+    "skills": [
+      "agileflow-epic-planner",
+      "agileflow-retro-facilitator",
+      "agileflow-story-writer",
+      "agileflow-tech-debt",
+      "brainstorming",
+      "changelog-generator",
+      "code-review-excellence",
+      "conflict-resolver",
+      "dispatching-parallel-agents",
+      "github-project-management",
+      "llm-evaluation",
+      "pattern-detector",
+      "systematic-debugging",
+      "version-bump",
+      "writing-plans"
+    ]
+  },
+  "Agent 8 - System Design": {
+    "number": 8,
+    "skills": [
+      "api-design-principles",
+      "architecture-patterns",
+      "brainstorming",
+      "code-review-excellence",
+      "conflict-resolver",
+      "cost-optimization",
+      "error-handling-patterns",
+      "microservices-patterns",
+      "pattern-detector",
+      "performance-optimization",
+      "performance-testing",
+      "systematic-debugging",
+      "testing-strategy",
+      "writing-plans"
+    ]
+  },
+  "Agent 9 - Database Schema Designer": {
+    "number": 9,
+    "skills": [
+      "brainstorming",
+      "code-review-excellence",
+      "conflict-resolver",
+      "cost-optimization",
+      "pattern-detector",
+      "performance-testing",
+      "systematic-debugging",
+      "writing-plans"
+    ]
+  },
+  "Agent 10 - API Contract Designer": {
+    "number": 10,
+    "skills": [
+      "api-design-principles",
+      "brainstorming",
+      "code-review-excellence",
+      "conflict-resolver",
+      "error-handling-patterns",
+      "writing-plans"
+    ]
+  },
+  "Agent 11 - Infrastructure Architect": {
+    "number": 11,
+    "skills": [
+      "api-design-principles",
+      "architecture-patterns",
+      "async-python-patterns",
+      "bash-defensive-patterns",
+      "code-review-excellence",
+      "code-transfer",
+      "cost-optimization",
+      "debugging-strategies",
+      "dependency-updater",
+      "distributed-tracing",
+      "error-handling-patterns",
+      "fastapi-templates",
+      "git-advanced-workflows",
+      "gitlab-ci-patterns",
+      "gitops-workflow",
+      "helm-chart-scaffolding",
+      "hybrid-cloud-networking",
+      "json-transformer",
+      "k8s-manifest-generator",
+      "k8s-security-policies",
+      "multi-cloud-architecture",
+      "nodejs-backend-patterns",
+      "performance-profiler",
+      "python-performance-optimization",
+      "python-testing-patterns",
+      "sast-configuration",
+      "systematic-debugging",
+      "terraform-module-library",
+      "typescript"
+    ]
+  },
+  "Agent 12 - Angular Component Generator": {
+    "number": 12,
+    "skills": [
+      "angular-migration",
+      "api-documentation",
+      "code-review-excellence",
+      "debugging-strategies",
+      "e2e-testing-patterns",
+      "git-advanced-workflows",
+      "javascript-testing-patterns",
+      "performance-profiler",
+      "refactoring-patterns",
+      "typescript",
+      "webapp-testing"
+    ]
+  },
+  "Agent 13 - UI Implementation": {
+    "number": 13,
+    "skills": [
+      "code-review-excellence",
+      "debugging-strategies",
+      "e2e-testing-patterns",
+      "error-handling-patterns",
+      "git-advanced-workflows",
+      "javascript-testing-patterns",
+      "performance-optimization",
+      "responsive-design",
+      "typescript",
+      "ui-ux-design"
+    ]
+  },
+  "Agent 14 - CSS/Styling": {
+    "number": 14,
+    "skills": [
+      "brand-guidelines",
+      "code-review-excellence",
+      "debugging-strategies",
+      "git-advanced-workflows",
+      "performance-profiler",
+      "refactoring-patterns",
+      "tailwindcss"
+    ]
+  },
+  "Agent 15 - Service Worker": {
+    "number": 15,
+    "skills": [
+      "debugging-strategies",
+      "e2e-testing-patterns",
+      "error-handling-patterns",
+      "git-advanced-workflows",
+      "javascript-testing-patterns",
+      "monitoring",
+      "performance-optimization",
+      "performance-profiler",
+      "root-cause-tracing",
+      "typescript"
+    ]
+  },
+  "Agent 16 - IndexedDB": {
+    "number": 16,
+    "skills": [
+      "code-review-excellence",
+      "debugging-strategies",
+      "error-handling-patterns",
+      "git-advanced-workflows",
+      "javascript-testing-patterns",
+      "performance-profiler"
+    ]
+  },
+  "Agent 17 - State Management": {
+    "number": 17,
+    "skills": [
+      "code-review-excellence",
+      "debugging-strategies",
+      "e2e-testing-patterns",
+      "error-handling-patterns",
+      "git-advanced-workflows",
+      "javascript-testing-patterns",
+      "performance-profiler",
+      "refactoring-patterns",
+      "typescript"
+    ]
+  },
+  "Agent 18 - Lambda Function Writer": {
+    "number": 18,
+    "skills": []
+  },
+  "Agent 19 - API Gateway Configuration": {
+    "number": 19,
+    "skills": []
+  },
+  "Agent 20 - DynamoDB Query": {
+    "number": 20,
+    "skills": []
+  },
+  "Agent 21 - Neptune Query": {
+    "number": 21,
+    "skills": []
+  },
+  "Agent 22 - Redis Cache": {
+    "number": 22,
+    "skills": []
+  },
+  "Agent 23 - Rules Engine": {
+    "number": 23,
+    "skills": []
+  },
+  "Agent 24 - Unit Test Writer (Frontend)": {
+    "number": 24,
+    "skills": []
+  },
+  "Agent 25 - Unit Test Writer (Backend)": {
+    "number": 25,
+    "skills": []
+  },
+  "Agent 26 - Integration Test": {
+    "number": 26,
+    "skills": []
+  },
+  "Agent 27 - E2E Test": {
+    "number": 27,
+    "skills": []
+  },
+  "Agent 28 - Performance Test": {
+    "number": 28,
+    "skills": []
+  },
+  "Agent 29 - Code Style Checker": {
+    "number": 29,
+    "skills": []
+  },
+  "Agent 30 - Security Review": {
+    "number": 30,
+    "skills": []
+  },
+  "Agent 31 - Architecture Compliance": {
+    "number": 31,
+    "skills": [
+      "architecture-patterns",
+      "microservices-patterns",
+      "distributed-tracing",
+      "error-handling-patterns",
+      "code-review-excellence",
+      "refactoring-patterns",
+      "terraform-module-library",
+      "helm-chart-scaffolding",
+      "gitops-workflow",
+      "dry-refactor",
+      "naming-analyzer",
+      "systematic-debugging",
+      "pattern-detector"
+    ]
+  },
+  "Agent 32 - Performance Review": {
+    "number": 32,
+    "skills": [
+      "performance-testing",
+      "performance-profiler",
+      "distributed-tracing",
+      "log-analyzer",
+      "cost-optimization",
+      "dependency-updater",
+      "systematic-debugging",
+      "code-explainer"
+    ]
+  },
+  "Agent 33 - CDK/Infrastructure Code": {
+    "number": 33,
+    "skills": []
+  },
+  "Agent 34 - CI/CD Pipeline": {
+    "number": 34,
+    "skills": [
+      "changelog-generator",
+      "dependency-upgrade",
+      "git-advanced-workflows",
+      "github-release-management",
+      "github-workflow-automation",
+      "gitlab-ci-patterns",
+      "hooks-automation",
+      "version-bump"
+    ]
+  },
+  "Agent 35 - Deployment": {
+    "number": 35,
+    "skills": [
+      "commit-message-formatter",
+      "dispatching-parallel-agents",
+      "error-recovery",
+      "git-advanced-workflows",
+      "gitops-workflow"
+    ]
+  },
+  "Agent 36 - Monitoring Configuration": {
+    "number": 36,
+    "skills": [
+      "cost-optimization",
+      "distributed-tracing",
+      "log-analyzer",
+      "performance-profiler",
+      "performance-testing",
+      "sast-configuration"
+    ]
+  },
+  "Agent 37 - API Documentation": {
+    "number": 37,
+    "skills": []
+  },
+  "Agent 38 - Code Documentation": {
+    "number": 38,
+    "skills": []
+  },
+  "Agent 39 - User Guide Writer": {
+    "number": 39,
+    "skills": []
+  },
+  "Agent 40 - Technical Specification": {
+    "number": 40,
+    "skills": []
+  }
+}
